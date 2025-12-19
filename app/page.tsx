@@ -8,7 +8,8 @@ import { getWeather } from "@/lib/weather";
 export default function Home() {
   const [city, setCity] = useState("Tehran");
   const [chartData, setChartData] = useState<any[]>([]);
-  const [currentTemp, setCurrentTemp] = useState<number | null>(null);
+  const [currentTemp, setCurrentTemp] = useState<number | null>(null); 
+  
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
 
